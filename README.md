@@ -96,3 +96,5 @@ This project is licensed under the [MIT License](LICENSE).
 ## Development checks
 
 Run `python3 -B tools/check.py quick` from the repository root. See [check prerequisites and commands](docs/conventions.md) and [repository layout](docs/architecture.md).
+
+After preparing the tools, run `python3 -B tools/quality.py install` once per checkout to install the hooks.
