@@ -5,3 +5,10 @@ Thumbs.db
 .idea/
 *.swp
 ~$*.xlsx
+
+# Local checks
+/artifacts/
+/.worktrees/
+.env
+.env.*
+__pycache__/

@@ -92,3 +92,7 @@ Current version: v0.1.0
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Development checks
+
+Run `python3 -B tools/check.py quick` from the repository root. See [check prerequisites and commands](docs/conventions.md) and [repository layout](docs/architecture.md).
